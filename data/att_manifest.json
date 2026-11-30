@@ -6480,6 +6480,15 @@
    "at": "2026-11-28"
   }
  ],
- "generatedAt": "2026-11-29T03:29:28.279Z",
- "report": []
+ "generatedAt": "2026-11-30T03:58:09.178Z",
+ "report": [
+  {
+   "job": "hanafn",
+   "err": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.hanafn.com/mediaRoom/hanaNews/noticeList.do\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "job": "shinhanlife",
+   "err": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.shinhanlife.co.kr/hp/cdhi0510.do\", waiting until \"domcontentloaded\"\n"
+  }
+ ]
 }
