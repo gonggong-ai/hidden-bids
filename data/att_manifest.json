@@ -1067,26 +1067,6 @@
   },
   {
    "org": "원광대학교",
-   "id": "564c809c5ca74d0486ccc878d4ba4453",
-   "title": "자동옥습기 1대 외 2종 구입",
-   "date": "2026-09-01",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "공고문-자동옥습기.hwp",
-     "path": "data/att/wku/564c809c5ca74d0486ccc878d4ba4453/공고문-자동옥습기.hwp",
-     "bytes": 71168
-    },
-    {
-     "name": "규격서-자동옥습기.pdf",
-     "path": "data/att/wku/564c809c5ca74d0486ccc878d4ba4453/규격서-자동옥습기.pdf",
-     "bytes": 140751
-    }
-   ],
-   "at": "2026-09-23"
-  },
-  {
-   "org": "원광대학교",
    "id": "abbdae5dcd2046eda826f5f6acfeb2c7",
    "title": "냉난방기 9대 구매 설치",
    "date": "2026-09-08",
@@ -6478,17 +6458,267 @@
     }
    ],
    "at": "2026-11-28"
-  }
- ],
- "generatedAt": "2026-11-30T03:58:09.178Z",
- "report": [
-  {
-   "job": "hanafn",
-   "err": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.hanafn.com/mediaRoom/hanaNews/noticeList.do\", waiting until \"domcontentloaded\"\n"
   },
   {
-   "job": "shinhanlife",
-   "err": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.shinhanlife.co.kr/hp/cdhi0510.do\", waiting until \"domcontentloaded\"\n"
+   "org": "신한라이프",
+   "id": "759cd751825c47b5becc",
+   "title": "고객 인사이트 운영체계 사전 컨설팅 업체 선정",
+   "date": "2026-11-30",
+   "link": "https://www.shinhanlife.co.kr/hp/cdhi0510.do",
+   "files": [
+    {
+     "name": "첨부1.[고객 인사이트 운영체계 사전 컨설팅] 비밀유지서약서.doc",
+     "path": "data/att/shinhanlife/759cd751825c47b5becc/첨부1.[고객 인사이트 운영체계 사전 컨설팅] 비밀유지서약서.doc",
+     "bytes": 51712
+    },
+    {
+     "name": "첨부2.[고객 인사이트 운영체계 사전 컨설팅] 입찰참가신청서.doc",
+     "path": "data/att/shinhanlife/759cd751825c47b5becc/첨부2.[고객 인사이트 운영체계 사전 컨설팅] 입찰참가신청서.doc",
+     "bytes": 40448
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  {
+   "org": "원광대학교",
+   "id": "6c19f135d8974b81b85efb31eef83294",
+   "title": "전자칠판 3대 외 3종",
+   "date": "2026-12-01",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-전자칠판 외.hwpx",
+     "path": "data/att/wku/6c19f135d8974b81b85efb31eef83294/공고문-전자칠판 외.hwpx",
+     "bytes": 76389
+    },
+    {
+     "name": "구매규격서_전자칠판 외.pdf",
+     "path": "data/att/wku/6c19f135d8974b81b85efb31eef83294/구매규격서_전자칠판 외.pdf",
+     "bytes": 200369
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  {
+   "org": "원광대학교",
+   "id": "19571ec948fe4a88b22144f3f38c2397",
+   "title": "강의용책상 16대 외 10종",
+   "date": "2026-12-01",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-강의용책상 외.hwpx",
+     "path": "data/att/wku/19571ec948fe4a88b22144f3f38c2397/공고문-강의용책상 외.hwpx",
+     "bytes": 76387
+    },
+    {
+     "name": "구매규격서_강의용책상 외.pdf",
+     "path": "data/att/wku/19571ec948fe4a88b22144f3f38c2397/구매규격서_강의용책상 외.pdf",
+     "bytes": 273778
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  {
+   "org": "원광대학교",
+   "id": "832d1b75832743f9a90f72ab6cc0b646",
+   "title": "냉장원심분리기 1대 구입",
+   "date": "2026-12-01",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-냉장원심분리기.hwpx",
+     "path": "data/att/wku/832d1b75832743f9a90f72ab6cc0b646/공고문-냉장원심분리기.hwpx",
+     "bytes": 76360
+    },
+    {
+     "name": "규격서-냉장원심분리기.pdf",
+     "path": "data/att/wku/832d1b75832743f9a90f72ab6cc0b646/규격서-냉장원심분리기.pdf",
+     "bytes": 112555
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  {
+   "org": "원광대학교",
+   "id": "b31e70dd59564e67bf2a98cace4700c9",
+   "title": "여성도뇨실습모형 6대 외 6종 구입",
+   "date": "2026-12-01",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-여성도뇨실습모형 외.hwpx",
+     "path": "data/att/wku/b31e70dd59564e67bf2a98cace4700c9/공고문-여성도뇨실습모형 외.hwpx",
+     "bytes": 76591
+    },
+    {
+     "name": "규격서-여성도뇨실습모형 외.pdf",
+     "path": "data/att/wku/b31e70dd59564e67bf2a98cace4700c9/규격서-여성도뇨실습모형 외.pdf",
+     "bytes": 564004
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  {
+   "org": "원광대학교",
+   "id": "771d63e40d6d43878c6acb153138c26b",
+   "title": "원광대학교 제14대 제15대 총장 이취임 봉고식 기념품 구매",
+   "date": "2026-12-01",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-장우산.hwpx",
+     "path": "data/att/wku/771d63e40d6d43878c6acb153138c26b/공고문-장우산.hwpx",
+     "bytes": 76529
+    },
+    {
+     "name": "구매규격서(장우산).pdf",
+     "path": "data/att/wku/771d63e40d6d43878c6acb153138c26b/구매규격서(장우산).pdf",
+     "bytes": 88559
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  {
+   "org": "원광대학교",
+   "id": "943bdde1d05f40be969dc6ed32bbb64d",
+   "title": "[앵커]3D CAD SolidWorks 교육 용역",
+   "date": "2026-12-01",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "과업지시서.hwp",
+     "path": "data/att/wku/943bdde1d05f40be969dc6ed32bbb64d/과업지시서.hwp",
+     "bytes": 71680
+    },
+    {
+     "name": "공개견적(2026.12.01.).hwp",
+     "path": "data/att/wku/943bdde1d05f40be969dc6ed32bbb64d/공개견적(2026.12.01.).hwp",
+     "bytes": 147456
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  {
+   "org": "원광대학교",
+   "id": "ff48ce82dc224972874ac0a54994e03f",
+   "title": "학생생활관 삼학관 창호 코킹공사",
+   "date": "2026-11-23",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "4.현장설명 참가 신청서.hwp",
+     "path": "data/att/wku/ff48ce82dc224972874ac0a54994e03f/4.현장설명 참가 신청서.hwp",
+     "bytes": 29184
+    },
+    {
+     "name": "2.시방서.pdf",
+     "path": "data/att/wku/ff48ce82dc224972874ac0a54994e03f/2.시방서.pdf",
+     "bytes": 38311
+    },
+    {
+     "name": "5.개인정보 이용동의서.hwp",
+     "path": "data/att/wku/ff48ce82dc224972874ac0a54994e03f/5.개인정보 이용동의서.hwp",
+     "bytes": 52224
+    },
+    {
+     "name": "1.공개견적 공고문.pdf",
+     "path": "data/att/wku/ff48ce82dc224972874ac0a54994e03f/1.공개견적 공고문.pdf",
+     "bytes": 79884
+    },
+    {
+     "name": "3.도면.pdf",
+     "path": "data/att/wku/ff48ce82dc224972874ac0a54994e03f/3.도면.pdf",
+     "bytes": 2082073
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  {
+   "org": "원광대학교",
+   "id": "d61bc9d88cf3457bb516f069f3fbb821",
+   "title": "[교육발전특구]2026년도 더봄 과학(생물) 영재 프로젝트 운영 용역",
+   "date": "2026-11-26",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "붙임2. 과업지시서..hwp",
+     "path": "data/att/wku/d61bc9d88cf3457bb516f069f3fbb821/붙임2. 과업지시서..hwp",
+     "bytes": 49152
+    },
+    {
+     "name": "붙임1. 공고문..hwp",
+     "path": "data/att/wku/d61bc9d88cf3457bb516f069f3fbb821/붙임1. 공고문..hwp",
+     "bytes": 81920
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ ],
+ "generatedAt": "2026-12-01T11:30:07.870Z",
+ "report": [
+  {
+   "org": "신한라이프",
+   "id": "759cd751825c47b5becc",
+   "title": "고객 인사이트 운영체계 사전 컨설팅 업체 선정",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "6c19f135d8974b81b85efb31eef83294",
+   "title": "전자칠판 3대 외 3종",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "19571ec948fe4a88b22144f3f38c2397",
+   "title": "강의용책상 16대 외 10종",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "832d1b75832743f9a90f72ab6cc0b646",
+   "title": "냉장원심분리기 1대 구입",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "b31e70dd59564e67bf2a98cace4700c9",
+   "title": "여성도뇨실습모형 6대 외 6종 구입",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "771d63e40d6d43878c6acb153138c26b",
+   "title": "원광대학교 제14대 제15대 총장 이취임 봉고식 기념품 구매",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "943bdde1d05f40be969dc6ed32bbb64d",
+   "title": "[앵커]3D CAD SolidWorks 교육 용역",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "ff48ce82dc224972874ac0a54994e03f",
+   "title": "학생생활관 삼학관 창호 코킹공사",
+   "files": 5,
+   "links": 5
+  },
+  {
+   "org": "원광대학교",
+   "id": "d61bc9d88cf3457bb516f069f3fbb821",
+   "title": "[교육발전특구]2026년도 더봄 과학(생물) 영재 프로젝트 운영 용역",
+   "files": 2,
+   "links": 2
   }
  ]
 }
