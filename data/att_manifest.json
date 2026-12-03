@@ -91,26 +91,6 @@
    "at": "2026-09-21"
   },
   {
-   "org": "신한라이프",
-   "id": "636fb2e0e64e48e39b45",
-   "title": "[연장공고] 사업소득 연말정산 업무대행 업체 선정",
-   "date": "2026-09-03",
-   "link": "https://www.shinhanlife.co.kr/hp/cdhi0510.do",
-   "files": [
-    {
-     "name": "(사업소득 연말정산 업무대행 업체 선정) 첨부 1. 비밀유지서약서.doc",
-     "path": "data/att/shinhanlife/636fb2e0e64e48e39b45/(사업소득 연말정산 업무대행 업체 선정) 첨부 1. 비밀유지서약서.doc",
-     "bytes": 55808
-    },
-    {
-     "name": "(사업소득 연말정산 업무대행 업체 선정) 첨부 2. 입찰참가신청서.doc",
-     "path": "data/att/shinhanlife/636fb2e0e64e48e39b45/(사업소득 연말정산 업무대행 업체 선정) 첨부 2. 입찰참가신청서.doc",
-     "bytes": 39424
-    }
-   ],
-   "at": "2026-09-21"
-  },
-  {
    "org": "원광대학교",
    "id": "a21c5820d6b7407785fee31a37f1ed56",
    "title": "(재공고) 비침습인젝터 3대 외 2종 구입",
@@ -1021,26 +1001,6 @@
      "name": "4.현장설명 참가신청서.hwp",
      "path": "data/att/wku/2bd52bb90f724791bfc5fae67f6de778/4.현장설명 참가신청서.hwp",
      "bytes": 72192
-    }
-   ],
-   "at": "2026-09-23"
-  },
-  {
-   "org": "원광대학교",
-   "id": "d5f4a688b73743fc9af0c4e53d50fa62",
-   "title": "조립컴퓨터 1대 구매",
-   "date": "2026-09-03",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "공고문-조립컴퓨터.hwp",
-     "path": "data/att/wku/d5f4a688b73743fc9af0c4e53d50fa62/공고문-조립컴퓨터.hwp",
-     "bytes": 140800
-    },
-    {
-     "name": "구매규격서-조립컴퓨터.pdf",
-     "path": "data/att/wku/d5f4a688b73743fc9af0c4e53d50fa62/구매규격서-조립컴퓨터.pdf",
-     "bytes": 147080
     }
    ],
    "at": "2026-09-23"
@@ -6758,51 +6718,212 @@
     }
    ],
    "at": "2026-12-03"
+  },
+  {
+   "org": "우리카드",
+   "id": "20261203140203390",
+   "title": "[제안공고] AI 통합(GPU/LLM) 운영 플랫폼 구축(종합평가)",
+   "date": "2026-12-03",
+   "link": "https://pc.wooricard.com/dcpc/yh1/cct/cct02/anc/H1CCT202S04.do#sn=20261203140203390",
+   "files": [
+    {
+     "name": "1. 입찰(제안)참가신청서_AI 통합(GPU,LLM) 운영 플랫폼 구축.docx",
+     "path": "data/att/wooricard/20261203140203390/1. 입찰(제안)참가신청서_AI 통합(GPU,LLM) 운영 플랫폼 구축.docx",
+     "bytes": 67813
+    },
+    {
+     "name": "2. 가격제안서 및 제안참가 서약서_AI 통합(GPU,LLM) 운영 플랫폼 구축.docx",
+     "path": "data/att/wooricard/20261203140203390/2. 가격제안서 및 제안참가 서약서_AI 통합(GPU,LLM) 운영 플랫폼 구축.docx",
+     "bytes": 20321
+    },
+    {
+     "name": "3. 제안발표 참여업체 정보_AI 통합(GPU,LLM) 운영 플랫폼 구축.docx",
+     "path": "data/att/wooricard/20261203140203390/3. 제안발표 참여업체 정보_AI 통합(GPU,LLM) 운영 플랫폼 구축.docx",
+     "bytes": 18359
+    },
+    {
+     "name": "4. 제안요청서(RFP)수령 서약서_AI 통합(GPU,LLM) 운영 플랫폼 구축.docx",
+     "path": "data/att/wooricard/20261203140203390/4. 제안요청서(RFP)수령 서약서_AI 통합(GPU,LLM) 운영 플랫폼 구축.docx",
+     "bytes": 19693
+    },
+    {
+     "name": "WCPM_사용자매뉴얼(협력사용).pdf",
+     "path": "data/att/wooricard/20261203140203390/WCPM_사용자매뉴얼(협력사용).pdf",
+     "bytes": 3391618
+    }
+   ],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "원광대학교",
+   "id": "2a78b052147043c487e8d10cbf6043f7",
+   "title": "자동제어발효조 1SET 구입",
+   "date": "2026-12-03",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-자동제어발효조.hwpx",
+     "path": "data/att/wku/2a78b052147043c487e8d10cbf6043f7/공고문-자동제어발효조.hwpx",
+     "bytes": 76284
+    },
+    {
+     "name": "규격서-자동제어발효조.pdf",
+     "path": "data/att/wku/2a78b052147043c487e8d10cbf6043f7/규격서-자동제어발효조.pdf",
+     "bytes": 128269
+    }
+   ],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "원광대학교",
+   "id": "a2b6cda6e0bd416db6b7bdffdc4d5a83",
+   "title": "동결건조기 1대 구입",
+   "date": "2026-12-03",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "원광대학교",
+   "id": "30a59d17c98447d9a08be9254c017991",
+   "title": "분취용 액체크로마토그래프 1대 구입",
+   "date": "2026-12-03",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-분취용 액체크로마토그래프.hwpx",
+     "path": "data/att/wku/30a59d17c98447d9a08be9254c017991/공고문-분취용 액체크로마토그래프.hwpx",
+     "bytes": 76485
+    },
+    {
+     "name": "규격서-분취용 액체크로마토그래프.pdf",
+     "path": "data/att/wku/30a59d17c98447d9a08be9254c017991/규격서-분취용 액체크로마토그래프.pdf",
+     "bytes": 133338
+    }
+   ],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "원광대학교",
+   "id": "039f2dc162d14248b978adb747253dba",
+   "title": "광학현미경 30대 구입",
+   "date": "2026-12-03",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-광학현미경.hwpx",
+     "path": "data/att/wku/039f2dc162d14248b978adb747253dba/공고문-광학현미경.hwpx",
+     "bytes": 76319
+    },
+    {
+     "name": "규격서-광학현미경.pdf",
+     "path": "data/att/wku/039f2dc162d14248b978adb747253dba/규격서-광학현미경.pdf",
+     "bytes": 107478
+    }
+   ],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "원광대학교",
+   "id": "e271ac52add8422281890be5f31b0500",
+   "title": "[앵커]전문기술의 산업현장 적용 및 실무역량 강화를 위한 경진대회 프로그램 용역",
+   "date": "2026-12-03",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "과업지시서.pdf",
+     "path": "data/att/wku/e271ac52add8422281890be5f31b0500/과업지시서.pdf",
+     "bytes": 191153
+    }
+   ],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "원광대학교",
+   "id": "bd84e17fe15745dc9ffc24bfa522e71c",
+   "title": "숭산기념관 2층 교감사무실 내부 수장공사",
+   "date": "2026-11-24",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "4.현장설명 참가 신청서.hwp",
+     "path": "data/att/wku/bd84e17fe15745dc9ffc24bfa522e71c/4.현장설명 참가 신청서.hwp",
+     "bytes": 29184
+    },
+    {
+     "name": "2.시방서.pdf",
+     "path": "data/att/wku/bd84e17fe15745dc9ffc24bfa522e71c/2.시방서.pdf",
+     "bytes": 43188
+    },
+    {
+     "name": "5.개인정보 이용동의서.hwp",
+     "path": "data/att/wku/bd84e17fe15745dc9ffc24bfa522e71c/5.개인정보 이용동의서.hwp",
+     "bytes": 52224
+    },
+    {
+     "name": "1.공개견적 공고문.pdf",
+     "path": "data/att/wku/bd84e17fe15745dc9ffc24bfa522e71c/1.공개견적 공고문.pdf",
+     "bytes": 81302
+    },
+    {
+     "name": "3.도면.pdf",
+     "path": "data/att/wku/bd84e17fe15745dc9ffc24bfa522e71c/3.도면.pdf",
+     "bytes": 1189226
+    }
+   ],
+   "at": "2026-12-04"
   }
  ],
- "generatedAt": "2026-12-02T18:01:15.734Z",
+ "generatedAt": "2026-12-03T22:05:51.746Z",
  "report": [
   {
    "org": "우리카드",
-   "id": "20261202133142721",
-   "title": "[입찰공고]스마트폰 테스트 기기 구매",
-   "files": 3,
-   "links": 3
+   "id": "20261203140203390",
+   "title": "[제안공고] AI 통합(GPU/LLM) 운영 플랫폼 구축(종합평가)",
+   "files": 5,
+   "links": 5
   },
   {
-   "org": "신한라이프",
-   "id": "14dd165745d44ac488ed",
-   "title": "2026년 지속가능경영보고서 컨설팅 업체 선정",
+   "org": "원광대학교",
+   "id": "2a78b052147043c487e8d10cbf6043f7",
+   "title": "자동제어발효조 1SET 구입",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "5bce91d5b2634709ba2d57e0c2c04054",
-   "title": "음향기기 무선마이크 1SET 외 2종 구입",
+   "id": "a2b6cda6e0bd416db6b7bdffdc4d5a83",
+   "title": "동결건조기 1대 구입",
+   "files": 0,
+   "links": 0
+  },
+  {
+   "org": "원광대학교",
+   "id": "30a59d17c98447d9a08be9254c017991",
+   "title": "분취용 액체크로마토그래프 1대 구입",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "3d762dbf18f84bdba501d9e319e6f43c",
-   "title": "사이니지모니터 2대 구매",
+   "id": "039f2dc162d14248b978adb747253dba",
+   "title": "광학현미경 30대 구입",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "54afcb5c62584ffda30cb2a4a15b837f",
-   "title": "1인용책상 40대 외 2종 구입",
-   "files": 2,
-   "links": 2
+   "id": "e271ac52add8422281890be5f31b0500",
+   "title": "[앵커]전문기술의 산업현장 적용 및 실무역량 강화를 위한 경진대회 프로그램 용역",
+   "files": 1,
+   "links": 1
   },
   {
    "org": "원광대학교",
-   "id": "6e115aa390cd45d1a808e7e3b78915ca",
-   "title": "조립컴퓨터 2대 외 5종 구매",
-   "files": 2,
-   "links": 2
+   "id": "bd84e17fe15745dc9ffc24bfa522e71c",
+   "title": "숭산기념관 2층 교감사무실 내부 수장공사",
+   "files": 5,
+   "links": 5
   }
  ]
 }
