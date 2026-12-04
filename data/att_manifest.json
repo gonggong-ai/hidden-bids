@@ -16,31 +16,6 @@
    "at": "2026-09-20"
   },
   {
-   "org": "우리카드",
-   "id": "20260904135338309",
-   "title": "[입찰공고] 기업카드 데이터 중계 시스템 內 개발 서버 추가 구축[Linux OS(Carepack 포함)]",
-   "date": "2026-09-04",
-   "link": "https://pc.wooricard.com/dcpc/yh1/cct/cct02/anc/H1CCT202S04.do#sn=20260904135338309",
-   "files": [
-    {
-     "name": "1. 제품도입 사양_기업카드 데이터 중계 시스템 內 개발 서버 추가 구축[Linux OS(Carepack 포함)].xlsx",
-     "path": "data/att/wooricard/20260904135338309/1. 제품도입 사양_기업카드 데이터 중계 시스템 內 개발 서버 추가 구축[Linux OS(Carepack 포함)].xlsx",
-     "bytes": 14712
-    },
-    {
-     "name": "2. 입찰(제안)참가신청서_기업카드 데이터 중계 시스템 內 개발 서버 추가 구축[Linux OS(Carepack 포함)].docx",
-     "path": "data/att/wooricard/20260904135338309/2. 입찰(제안)참가신청서_기업카드 데이터 중계 시스템 內 개발 서버 추가 구축[Linux OS(Carepack 포함)].docx",
-     "bytes": 70093
-    },
-    {
-     "name": "WCPM_사용자매뉴얼(협력사용).pdf",
-     "path": "data/att/wooricard/20260904135338309/WCPM_사용자매뉴얼(협력사용).pdf",
-     "bytes": 3391618
-    }
-   ],
-   "at": "2026-09-20"
-  },
-  {
    "org": "하나금융그룹",
    "id": "10000148",
    "title": "[입찰공고] 하나금융그룹 '연결회계시스템 구축 사업’ 제안 재공고 제안서 및 입찰서류 제출기한 : 2026년 9월 22일(화요일) 오전 11시까지",
@@ -6780,7 +6755,18 @@
    "title": "동결건조기 1대 구입",
    "date": "2026-12-03",
    "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [],
+   "files": [
+    {
+     "name": "공고문-동결건조기.hwpx",
+     "path": "data/att/wku/a2b6cda6e0bd416db6b7bdffdc4d5a83/공고문-동결건조기.hwpx",
+     "bytes": 76196
+    },
+    {
+     "name": "규격서-동결건조기.pdf",
+     "path": "data/att/wku/a2b6cda6e0bd416db6b7bdffdc4d5a83/규격서-동결건조기.pdf",
+     "bytes": 130844
+    }
+   ],
    "at": "2026-12-04"
   },
   {
@@ -6872,21 +6858,168 @@
     }
    ],
    "at": "2026-12-04"
-  }
- ],
- "generatedAt": "2026-12-03T22:05:51.746Z",
- "report": [
+  },
   {
    "org": "우리카드",
-   "id": "20261203140203390",
-   "title": "[제안공고] AI 통합(GPU/LLM) 운영 플랫폼 구축(종합평가)",
-   "files": 5,
-   "links": 5
+   "id": "20261204111336891",
+   "title": "[입찰재공고] 고속스캐너 도입",
+   "date": "2026-12-04",
+   "link": "https://pc.wooricard.com/dcpc/yh1/cct/cct02/anc/H1CCT202S04.do#sn=20261204111336891",
+   "files": [
+    {
+     "name": "4_1. 제품도입 사양.xlsx",
+     "path": "data/att/wooricard/20261204111336891/4_1. 제품도입 사양.xlsx",
+     "bytes": 10983
+    },
+    {
+     "name": "4_1. 입찰(제안)참가신청서.docx",
+     "path": "data/att/wooricard/20261204111336891/4_1. 입찰(제안)참가신청서.docx",
+     "bytes": 70171
+    },
+    {
+     "name": "WCPM_사용자매뉴얼(협력사용).pdf",
+     "path": "data/att/wooricard/20261204111336891/WCPM_사용자매뉴얼(협력사용).pdf",
+     "bytes": 3391618
+    }
+   ],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "신한라이프",
+   "id": "1a230b12aa7a46e3bb5e",
+   "title": "와탭 라이선스 ULA계약",
+   "date": "2026-12-04",
+   "link": "https://www.shinhanlife.co.kr/hp/cdhi0510.do",
+   "files": [
+    {
+     "name": "첨부1.[와탭 라이선스 ULA계약] 비밀유지서약서.doc",
+     "path": "data/att/shinhanlife/1a230b12aa7a46e3bb5e/첨부1.[와탭 라이선스 ULA계약] 비밀유지서약서.doc",
+     "bytes": 47616
+    },
+    {
+     "name": "첨부2.[와탭 라이선스 ULA계약] 입찰참가신청서.doc",
+     "path": "data/att/shinhanlife/1a230b12aa7a46e3bb5e/첨부2.[와탭 라이선스 ULA계약] 입찰참가신청서.doc",
+     "bytes": 40448
+    }
+   ],
+   "at": "2026-12-04"
   },
   {
    "org": "원광대학교",
-   "id": "2a78b052147043c487e8d10cbf6043f7",
-   "title": "자동제어발효조 1SET 구입",
+   "id": "64c4ea0ec6ce484f8fe4c9033c913275",
+   "title": "의학관 4층 개방형실험실 냉난방기 구매 설치",
+   "date": "2026-12-04",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문(냉난방기).hwpx",
+     "path": "data/att/wku/64c4ea0ec6ce484f8fe4c9033c913275/공고문(냉난방기).hwpx",
+     "bytes": 77597
+    },
+    {
+     "name": "물품내역서 및 특별시방서.pdf",
+     "path": "data/att/wku/64c4ea0ec6ce484f8fe4c9033c913275/물품내역서 및 특별시방서.pdf",
+     "bytes": 87225
+    },
+    {
+     "name": "도면.pdf",
+     "path": "data/att/wku/64c4ea0ec6ce484f8fe4c9033c913275/도면.pdf",
+     "bytes": 192638
+    }
+   ],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "원광대학교",
+   "id": "19b491f0f1424614b6866faa31ff3150",
+   "title": "순환식체력검정용 측정장비세트 외 7종 구입",
+   "date": "2026-12-04",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "원광대학교",
+   "id": "0b616402b8504ceba355498af166156c",
+   "title": "조립컴퓨터 3대 외 3종 구매",
+   "date": "2026-12-04",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문--조립컴퓨터 외.hwpx",
+     "path": "data/att/wku/0b616402b8504ceba355498af166156c/공고문--조립컴퓨터 외.hwpx",
+     "bytes": 76179
+    },
+    {
+     "name": "구매규격서-조립컴퓨터 외.pdf",
+     "path": "data/att/wku/0b616402b8504ceba355498af166156c/구매규격서-조립컴퓨터 외.pdf",
+     "bytes": 140375
+    }
+   ],
+   "at": "2026-12-04"
+  },
+  {
+   "org": "원광대학교",
+   "id": "009dab1fb5b045bcbf552b6a20578f44",
+   "title": "디지털 해부학 테이블 5대 외 1종 구입",
+   "date": "2026-12-04",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-디지털 해부학 테이블.hwpx",
+     "path": "data/att/wku/009dab1fb5b045bcbf552b6a20578f44/공고문-디지털 해부학 테이블.hwpx",
+     "bytes": 76554
+    },
+    {
+     "name": "규격서-디지털 해부학 테이블.pdf",
+     "path": "data/att/wku/009dab1fb5b045bcbf552b6a20578f44/규격서-디지털 해부학 테이블.pdf",
+     "bytes": 206441
+    }
+   ],
+   "at": "2026-12-04"
+  }
+ ],
+ "generatedAt": "2026-12-04T11:28:41.534Z",
+ "report": [
+  {
+   "org": "우리카드",
+   "id": "20261204111336891",
+   "title": "[입찰재공고] 고속스캐너 도입",
+   "files": 3,
+   "links": 3
+  },
+  {
+   "org": "신한라이프",
+   "id": "1a230b12aa7a46e3bb5e",
+   "title": "와탭 라이선스 ULA계약",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "64c4ea0ec6ce484f8fe4c9033c913275",
+   "title": "의학관 4층 개방형실험실 냉난방기 구매 설치",
+   "files": 3,
+   "links": 3
+  },
+  {
+   "org": "원광대학교",
+   "id": "19b491f0f1424614b6866faa31ff3150",
+   "title": "순환식체력검정용 측정장비세트 외 7종 구입",
+   "files": 0,
+   "links": 0
+  },
+  {
+   "org": "원광대학교",
+   "id": "0b616402b8504ceba355498af166156c",
+   "title": "조립컴퓨터 3대 외 3종 구매",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "009dab1fb5b045bcbf552b6a20578f44",
+   "title": "디지털 해부학 테이블 5대 외 1종 구입",
    "files": 2,
    "links": 2
   },
@@ -6894,36 +7027,8 @@
    "org": "원광대학교",
    "id": "a2b6cda6e0bd416db6b7bdffdc4d5a83",
    "title": "동결건조기 1대 구입",
-   "files": 0,
-   "links": 0
-  },
-  {
-   "org": "원광대학교",
-   "id": "30a59d17c98447d9a08be9254c017991",
-   "title": "분취용 액체크로마토그래프 1대 구입",
    "files": 2,
    "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "039f2dc162d14248b978adb747253dba",
-   "title": "광학현미경 30대 구입",
-   "files": 2,
-   "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "e271ac52add8422281890be5f31b0500",
-   "title": "[앵커]전문기술의 산업현장 적용 및 실무역량 강화를 위한 경진대회 프로그램 용역",
-   "files": 1,
-   "links": 1
-  },
-  {
-   "org": "원광대학교",
-   "id": "bd84e17fe15745dc9ffc24bfa522e71c",
-   "title": "숭산기념관 2층 교감사무실 내부 수장공사",
-   "files": 5,
-   "links": 5
   }
  ]
 }
