@@ -6990,14 +6990,11 @@
    "at": "2026-12-04"
   }
  ],
- "generatedAt": "2026-12-05T04:03:33.761Z",
+ "generatedAt": "2026-12-06T03:42:37.712Z",
  "report": [
   {
-   "org": "원광대학교",
-   "id": "19b491f0f1424614b6866faa31ff3150",
-   "title": "순환식체력검정용 측정장비세트 외 7종 구입",
-   "files": 2,
-   "links": 2
+   "job": "shinhanlife",
+   "err": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.shinhanlife.co.kr/hp/cdhi0510.do\", waiting until \"domcontentloaded\"\n"
   }
  ]
 }
