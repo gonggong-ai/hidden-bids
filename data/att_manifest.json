@@ -7585,22 +7585,6 @@
    "at": "2026-12-12"
   }
  ],
- "generatedAt": "2026-12-12T12:12:55.676Z",
- "report": [
-  {
-   "job": "wooricard",
-   "err": "목록 데이터를 세 번 다 못 읽음"
-  },
-  {
-   "job": "shinhanlife",
-   "err": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.shinhanlife.co.kr/hp/cdhi0510.do\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-   "org": "원광대학교",
-   "id": "aa5b41f794d148178e813975e9924769",
-   "title": "생명융합교육공간(자연과학관) 수장 공사(1차)",
-   "files": 4,
-   "links": 4
-  }
- ]
+ "generatedAt": "2026-12-13T09:54:56.664Z",
+ "report": []
 }
