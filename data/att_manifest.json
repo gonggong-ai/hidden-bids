@@ -82,46 +82,6 @@
   },
   {
    "org": "원광대학교",
-   "id": "586c5289cd9443319f57372d2d363c20",
-   "title": "[교육발전특구]찾아가는 진로 비전·취업 역량 강화 캠프 운영 용역",
-   "date": "2026-09-17",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "공개견적 공고문.hwp",
-     "path": "data/att/wku/586c5289cd9443319f57372d2d363c20/공개견적 공고문.hwp",
-     "bytes": 81920
-    },
-    {
-     "name": "과업지시서.hwp",
-     "path": "data/att/wku/586c5289cd9443319f57372d2d363c20/과업지시서.hwp",
-     "bytes": 49152
-    }
-   ],
-   "at": "2026-09-21"
-  },
-  {
-   "org": "원광대학교",
-   "id": "bfa05b58b5604ea897e559700ab71593",
-   "title": "2026학년도 원광대학교 취업박람회 부스 설치외 영역",
-   "date": "2026-09-17",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "2026학년도 원광대학교 취업박람회 과업지시서.hwp",
-     "path": "data/att/wku/bfa05b58b5604ea897e559700ab71593/2026학년도 원광대학교 취업박람회 과업지시서.hwp",
-     "bytes": 30720
-    },
-    {
-     "name": "공개견적_부스설치외_양식.hwp",
-     "path": "data/att/wku/bfa05b58b5604ea897e559700ab71593/공개견적_부스설치외_양식.hwp",
-     "bytes": 67072
-    }
-   ],
-   "at": "2026-09-21"
-  },
-  {
-   "org": "원광대학교",
    "id": "b75f1f4c0de143f3aea14fa9159f4696",
    "title": "(재공고) 임실로코노미 오수반려누리 반려동물목욕실 건축공사",
    "date": "2026-09-21",
@@ -7653,70 +7613,61 @@
     }
    ],
    "at": "2026-12-16"
+  },
+  {
+   "org": "신한라이프",
+   "id": "d3195bfee5634e7a81a8",
+   "title": "신한라이프 정보보호 통합 유지보수 업체 선정",
+   "date": "2026-12-17",
+   "link": "https://www.shinhanlife.co.kr/hp/cdhi0510.do",
+   "files": [
+    {
+     "name": "첨부1. (정보보호 통합 유지보수 업체 선정) 비밀유지서약서.doc",
+     "path": "data/att/shinhanlife/d3195bfee5634e7a81a8/첨부1. (정보보호 통합 유지보수 업체 선정) 비밀유지서약서.doc",
+     "bytes": 51712
+    },
+    {
+     "name": "첨부2. (정보보호 통합 유지보수 업체 선정) 입찰참가신청서.doc",
+     "path": "data/att/shinhanlife/d3195bfee5634e7a81a8/첨부2. (정보보호 통합 유지보수 업체 선정) 입찰참가신청서.doc",
+     "bytes": 40448
+    }
+   ],
+   "at": "2026-12-17"
+  },
+  {
+   "org": "원광대학교",
+   "id": "d3d43fd1f7624b7a920dc34c3217f28c",
+   "title": "채소절단기 1대 구입",
+   "date": "2026-12-17",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-채소절단기.hwpx",
+     "path": "data/att/wku/d3d43fd1f7624b7a920dc34c3217f28c/공고문-채소절단기.hwpx",
+     "bytes": 67178
+    },
+    {
+     "name": "구매규격서-채소절단기.pdf",
+     "path": "data/att/wku/d3d43fd1f7624b7a920dc34c3217f28c/구매규격서-채소절단기.pdf",
+     "bytes": 84056
+    }
+   ],
+   "at": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-16T10:06:57.264Z",
+ "generatedAt": "2026-12-17T03:00:16.662Z",
  "report": [
   {
-   "org": "원광대학교",
-   "id": "aa1faf5b562c49f480e1b716b11ad4a6",
-   "title": "모티피지오 프로 1대 구입",
+   "org": "신한라이프",
+   "id": "d3195bfee5634e7a81a8",
+   "title": "신한라이프 정보보호 통합 유지보수 업체 선정",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "697ef2ed23a749ea8e65bf589fdd1fa4",
-   "title": "강의용 책상 30점 외 3종 구입",
-   "files": 2,
-   "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "bae6a1b82efd44009534003863259d29",
-   "title": "전자칠판 1대 외 2종 구입",
-   "files": 2,
-   "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "e0892d82550243d7ab31aa6e26553d20",
-   "title": "대학혁신사업단 홍보용 웰컴키트 1500개 제작 구입",
-   "files": 2,
-   "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "d8aae92d533e40f39dc00dc73e8f8d40",
-   "title": "[ANCHOR][T4+1][2차년도]식단관리 프로그램 고도화 용역",
-   "files": 2,
-   "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "8adb451acf654e2f8890bbc49964da96",
-   "title": "(재공고)심전도(ECG) 측정용 생체신호 수집 시스템 2대 구매",
-   "files": 2,
-   "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "e05a7eeb6a3c4a25a1d305167f686aea",
-   "title": "(재공고)심전도(ECG) 측정용 생체신호 수집 시스템 2대 구매",
-   "files": 2,
-   "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "8993502b8940456383ea2d7403151f96",
-   "title": "(재공고)심전도(ECG) 측정용 생체신호 수집 시스템 2대 구매",
-   "files": 2,
-   "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "018fca951c3e4847bac91da99b871ce7",
-   "title": "자연과학관 간호학과 실습실 구성 전기공사",
+   "id": "d3d43fd1f7624b7a920dc34c3217f28c",
+   "title": "채소절단기 1대 구입",
    "files": 2,
    "links": 2
   }
