@@ -42,46 +42,6 @@
   },
   {
    "org": "원광대학교",
-   "id": "0e9f1c6c00e94080b3ec8f289088088a",
-   "title": "[교육발전특구]2026년 더봄 힐링로드 원정대 운영 용역",
-   "date": "2026-09-18",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "붙임1. 공고문.hwp",
-     "path": "data/att/wku/0e9f1c6c00e94080b3ec8f289088088a/붙임1. 공고문.hwp",
-     "bytes": 147456
-    },
-    {
-     "name": "붙임2. 과업지시서.hwp",
-     "path": "data/att/wku/0e9f1c6c00e94080b3ec8f289088088a/붙임2. 과업지시서.hwp",
-     "bytes": 49152
-    }
-   ],
-   "at": "2026-09-21"
-  },
-  {
-   "org": "원광대학교",
-   "id": "375bb8c7c5834feeafd41b3967e89027",
-   "title": "[교육발전특구]2026 찾아가는 연극교실 운영 용역",
-   "date": "2026-09-18",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "붙임1. 견적서.pdf",
-     "path": "data/att/wku/375bb8c7c5834feeafd41b3967e89027/붙임1. 견적서.pdf",
-     "bytes": 106078
-    },
-    {
-     "name": "붙임2. 과업지시서.hwp",
-     "path": "data/att/wku/375bb8c7c5834feeafd41b3967e89027/붙임2. 과업지시서.hwp",
-     "bytes": 49152
-    }
-   ],
-   "at": "2026-09-21"
-  },
-  {
-   "org": "원광대학교",
    "id": "b75f1f4c0de143f3aea14fa9159f4696",
    "title": "(재공고) 임실로코노미 오수반려누리 반려동물목욕실 건축공사",
    "date": "2026-09-21",
@@ -7655,21 +7615,11 @@
    "at": "2026-12-17"
   }
  ],
- "generatedAt": "2026-12-17T03:00:16.662Z",
+ "generatedAt": "2026-12-18T01:56:29.753Z",
  "report": [
   {
-   "org": "신한라이프",
-   "id": "d3195bfee5634e7a81a8",
-   "title": "신한라이프 정보보호 통합 유지보수 업체 선정",
-   "files": 2,
-   "links": 2
-  },
-  {
-   "org": "원광대학교",
-   "id": "d3d43fd1f7624b7a920dc34c3217f28c",
-   "title": "채소절단기 1대 구입",
-   "files": 2,
-   "links": 2
+   "job": "wku",
+   "err": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://intra.wku.ac.kr/services/contract/cntrc.jsp?state=I\nCall log:\n  - navigating to \"https://intra.wku.ac.kr/services/contract/cntrc.jsp?state=I\", waiting "
   }
  ]
 }
