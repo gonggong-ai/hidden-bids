@@ -2,181 +2,6 @@
  "items": [
   {
    "org": "원광대학교",
-   "id": "4d220be2a12f449bb8f244168da88d96",
-   "title": "[글로컬-지역상생사업] 취업매칭데이 관련 행사 부스 운영 진행 용역",
-   "date": "2026-09-22",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "공고문.hwp",
-     "path": "data/att/wku/4d220be2a12f449bb8f244168da88d96/공고문.hwp",
-     "bytes": 72192
-    },
-    {
-     "name": "1. 과업지시서.hwp",
-     "path": "data/att/wku/4d220be2a12f449bb8f244168da88d96/1. 과업지시서.hwp",
-     "bytes": 1048576
-    }
-   ],
-   "at": "2026-09-23"
-  },
-  {
-   "org": "원광대학교",
-   "id": "023793b452ac4ee88945072e4e20d0dc",
-   "title": "농생명융합대학 거점화 센터 구축에 따른 천장형냉난방기(GHP) 설치 공사",
-   "date": "2026-09-22",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "입찰공고문.hwp",
-     "path": "data/att/wku/023793b452ac4ee88945072e4e20d0dc/입찰공고문.hwp",
-     "bytes": 131072
-    },
-    {
-     "name": "설계도서(공고용).zip",
-     "path": "data/att/wku/023793b452ac4ee88945072e4e20d0dc/설계도서(공고용).zip",
-     "bytes": 6341997
-    },
-    {
-     "name": "현장설명조서.hwp",
-     "path": "data/att/wku/023793b452ac4ee88945072e4e20d0dc/현장설명조서.hwp",
-     "bytes": 64512
-    },
-    {
-     "name": "입찰참가서류.hwp",
-     "path": "data/att/wku/023793b452ac4ee88945072e4e20d0dc/입찰참가서류.hwp",
-     "bytes": 57344
-    },
-    {
-     "name": "입찰유의서_공사.hwp",
-     "path": "data/att/wku/023793b452ac4ee88945072e4e20d0dc/입찰유의서_공사.hwp",
-     "bytes": 70656
-    }
-   ],
-   "at": "2026-09-24"
-  },
-  {
-   "org": "원광대학교",
-   "id": "a7073b69cb904162beba15ca8fb3565e",
-   "title": "(재공고) 학교법인 원광학원 임대업체 선정 입찰",
-   "date": "2026-09-22",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "2. 계약일반조건.hwp",
-     "path": "data/att/wku/a7073b69cb904162beba15ca8fb3565e/2. 계약일반조건.hwp",
-     "bytes": 65024
-    },
-    {
-     "name": "1. (재공고) 학교법인 원광학원 임대업체 선정 입찰.hwp",
-     "path": "data/att/wku/a7073b69cb904162beba15ca8fb3565e/1. (재공고) 학교법인 원광학원 임대업체 선정 입찰.hwp",
-     "bytes": 156160
-    }
-   ],
-   "at": "2026-09-23"
-  },
-  {
-   "org": "원광대학교",
-   "id": "91f48c67f02f4ce1baf738b6205caf66",
-   "title": "클린벤치 2대 구매",
-   "date": "2026-09-22",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "공고문-클린벤치 2대.hwp",
-     "path": "data/att/wku/91f48c67f02f4ce1baf738b6205caf66/공고문-클린벤치 2대.hwp",
-     "bytes": 71168
-    },
-    {
-     "name": "구매규격서-클린벤치 2대.pdf",
-     "path": "data/att/wku/91f48c67f02f4ce1baf738b6205caf66/구매규격서-클린벤치 2대.pdf",
-     "bytes": 120301
-    }
-   ],
-   "at": "2026-09-23"
-  },
-  {
-   "org": "원광대학교",
-   "id": "0e9bf02a28b94cbabda2ec265702f8ff",
-   "title": "(재공고) 이온스퍼터코터 1대 외 1종 구입",
-   "date": "2026-09-22",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "재공고문-이온스퍼터코터.hwp",
-     "path": "data/att/wku/0e9bf02a28b94cbabda2ec265702f8ff/재공고문-이온스퍼터코터.hwp",
-     "bytes": 74752
-    },
-    {
-     "name": "규격서-이온스퍼터코터 1대 외 1종 구입.pdf",
-     "path": "data/att/wku/0e9bf02a28b94cbabda2ec265702f8ff/규격서-이온스퍼터코터 1대 외 1종 구입.pdf",
-     "bytes": 108838
-    }
-   ],
-   "at": "2026-09-23"
-  },
-  {
-   "org": "원광대학교",
-   "id": "038f235578af40539e4b7f6ac246122d",
-   "title": "조립컴퓨터 15대 외 종 구입",
-   "date": "2026-09-22",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "공고문-조립컴퓨터 15대.hwp",
-     "path": "data/att/wku/038f235578af40539e4b7f6ac246122d/공고문-조립컴퓨터 15대.hwp",
-     "bytes": 71168
-    },
-    {
-     "name": "규격서-조립컴퓨터 15대.pdf",
-     "path": "data/att/wku/038f235578af40539e4b7f6ac246122d/규격서-조립컴퓨터 15대.pdf",
-     "bytes": 127664
-    }
-   ],
-   "at": "2026-09-23"
-  },
-  {
-   "org": "원광대학교",
-   "id": "509e1d45ef564968910fa2c8c60546c3",
-   "title": "(재공고) 헤드테라피 종합기기 4대 구입",
-   "date": "2026-09-22",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "재공고문-헤드테라피.hwp",
-     "path": "data/att/wku/509e1d45ef564968910fa2c8c60546c3/재공고문-헤드테라피.hwp",
-     "bytes": 74752
-    },
-    {
-     "name": "규격서-헤드테라피 종합기기 4대 구입.pdf",
-     "path": "data/att/wku/509e1d45ef564968910fa2c8c60546c3/규격서-헤드테라피 종합기기 4대 구입.pdf",
-     "bytes": 135763
-    }
-   ],
-   "at": "2026-09-23"
-  },
-  {
-   "org": "원광대학교",
-   "id": "b8aae76329a041f29e0012dbbf1f67d2",
-   "title": "메이크업의자 10점 외 3종 구입",
-   "date": "2026-09-22",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "공고문-메이크업의자.hwp",
-     "path": "data/att/wku/b8aae76329a041f29e0012dbbf1f67d2/공고문-메이크업의자.hwp",
-     "bytes": 71168
-    },
-    {
-     "name": "규격서-메이크업의자.pdf",
-     "path": "data/att/wku/b8aae76329a041f29e0012dbbf1f67d2/규격서-메이크업의자.pdf",
-     "bytes": 143044
-    }
-   ],
-   "at": "2026-09-23"
-  },
-  {
-   "org": "원광대학교",
    "id": "f57d73faa9cb4bb2af3e1341f84cd111",
    "title": "WON+PBL 교과 및 비교과 역량진단 도구 개발",
    "date": "2026-09-28",
@@ -609,36 +434,6 @@
     }
    ],
    "at": "2026-10-03"
-  },
-  {
-   "org": "원광대학교",
-   "id": "b294d3f9ab8549c2bac9169e30f8a928",
-   "title": "대학본부 3층 총무처장실, 기획처장실 천장형냉난방기(EHP) 설치 공사",
-   "date": "2026-09-22",
-   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
-   "files": [
-    {
-     "name": "1.공개견적 관련 양식.hwp",
-     "path": "data/att/wku/b294d3f9ab8549c2bac9169e30f8a928/1.공개견적 관련 양식.hwp",
-     "bytes": 88064
-    },
-    {
-     "name": "2.특기시방서.hwp",
-     "path": "data/att/wku/b294d3f9ab8549c2bac9169e30f8a928/2.특기시방서.hwp",
-     "bytes": 57344
-    },
-    {
-     "name": "3. 도면.pdf",
-     "path": "data/att/wku/b294d3f9ab8549c2bac9169e30f8a928/3. 도면.pdf",
-     "bytes": 134804
-    },
-    {
-     "name": "4.현장설명 참가신청서.hwp",
-     "path": "data/att/wku/b294d3f9ab8549c2bac9169e30f8a928/4.현장설명 참가신청서.hwp",
-     "bytes": 72192
-    }
-   ],
-   "at": "2026-10-06"
   },
   {
    "org": "원광대학교",
@@ -7708,37 +7503,127 @@
     }
    ],
    "at": "2026-12-21"
+  },
+  {
+   "org": "원광대학교",
+   "id": "e60ecaac57de4fd6afbbd457ca612790",
+   "title": "[글로컬]2026학년도 중국 후난중의약대학 의생명 분야 한·중 전문가 연수 행사용역",
+   "date": "2026-12-22",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "1_용역 공개견적 공고.hwpx",
+     "path": "data/att/wku/e60ecaac57de4fd6afbbd457ca612790/1_용역 공개견적 공고.hwpx",
+     "bytes": 66366
+    },
+    {
+     "name": "2_과업지시서_중국 후난중의약대학 의생명분야 전문가 연수 행사용역.pdf",
+     "path": "data/att/wku/e60ecaac57de4fd6afbbd457ca612790/2_과업지시서_중국 후난중의약대학 의생명분야 전문가 연수 행사용역.pdf",
+     "bytes": 203070
+    }
+   ],
+   "at": "2026-12-22"
+  },
+  {
+   "org": "원광대학교",
+   "id": "38e739624bb44d56be895a07c218adde",
+   "title": "(재공고) 채소절단기 1대 구입",
+   "date": "2026-12-22",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "재공고문-채소절단기.hwpx",
+     "path": "data/att/wku/38e739624bb44d56be895a07c218adde/재공고문-채소절단기.hwpx",
+     "bytes": 67543
+    },
+    {
+     "name": "구매규격서-채소절단기.pdf",
+     "path": "data/att/wku/38e739624bb44d56be895a07c218adde/구매규격서-채소절단기.pdf",
+     "bytes": 84056
+    }
+   ],
+   "at": "2026-12-22"
+  },
+  {
+   "org": "원광대학교",
+   "id": "6a61d29e6a9e43a2bca30d42447615a8",
+   "title": "[앵커][모빌리티X웰니스]3D 디지털 풋케어 기반 개인맞춤형 인솔 제작 프로그램 용역",
+   "date": "2026-12-21",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공개견적 관련 양식_12.21..hwp",
+     "path": "data/att/wku/6a61d29e6a9e43a2bca30d42447615a8/공개견적 관련 양식_12.21..hwp",
+     "bytes": 81920
+    },
+    {
+     "name": "3. 과업지시서.pdf",
+     "path": "data/att/wku/6a61d29e6a9e43a2bca30d42447615a8/3. 과업지시서.pdf",
+     "bytes": 133536
+    }
+   ],
+   "at": "2026-12-22"
+  },
+  {
+   "org": "원광대학교",
+   "id": "32b8364307034240b7f3e53d2f0d7ef1",
+   "title": "원 체육관 외 2개관 소방 자동화재탐지설비 교체 및 보수공사",
+   "date": "2026-12-16",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "1. 공개견적 공고문.pdf",
+     "path": "data/att/wku/32b8364307034240b7f3e53d2f0d7ef1/1. 공개견적 공고문.pdf",
+     "bytes": 80143
+    },
+    {
+     "name": "2. 시방서.pdf",
+     "path": "data/att/wku/32b8364307034240b7f3e53d2f0d7ef1/2. 시방서.pdf",
+     "bytes": 40429
+    },
+    {
+     "name": "3. 소방시설 작동점검 지적사항.pdf",
+     "path": "data/att/wku/32b8364307034240b7f3e53d2f0d7ef1/3. 소방시설 작동점검 지적사항.pdf",
+     "bytes": 36524
+    },
+    {
+     "name": "4. 개인정보 이용동의서.hwp",
+     "path": "data/att/wku/32b8364307034240b7f3e53d2f0d7ef1/4. 개인정보 이용동의서.hwp",
+     "bytes": 60416
+    }
+   ],
+   "at": "2026-12-22"
   }
  ],
- "generatedAt": "2026-12-21T01:50:02.516Z",
+ "generatedAt": "2026-12-22T03:41:42.554Z",
  "report": [
   {
-   "org": "우리카드",
-   "id": "20261221094613593",
-   "title": "[입찰공고]DBMS Tool 도입",
-   "files": 3,
-   "links": 3
-  },
-  {
-   "org": "우리카드",
-   "id": "20261221093436787",
-   "title": "[제안공고] PC보안 시스템 재구축(종합평가)",
-   "files": 5,
-   "links": 5
-  },
-  {
-   "org": "신한라이프",
-   "id": "a2878623d2e641d4916b",
-   "title": "인증서 관리시스템 구축 업체 선정",
+   "org": "원광대학교",
+   "id": "e60ecaac57de4fd6afbbd457ca612790",
+   "title": "[글로컬]2026학년도 중국 후난중의약대학 의생명 분야 한·중 전문가 연수 행사용역",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "cbae7d4330cf4d628334b2145f7298f0",
-   "title": "2026년 외식업소 위생 분야 교육·컨설팅 용역",
+   "id": "38e739624bb44d56be895a07c218adde",
+   "title": "(재공고) 채소절단기 1대 구입",
    "files": 2,
    "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "6a61d29e6a9e43a2bca30d42447615a8",
+   "title": "[앵커][모빌리티X웰니스]3D 디지털 풋케어 기반 개인맞춤형 인솔 제작 프로그램 용역",
+   "files": 2,
+   "links": 2
+  },
+  {
+   "org": "원광대학교",
+   "id": "32b8364307034240b7f3e53d2f0d7ef1",
+   "title": "원 체육관 외 2개관 소방 자동화재탐지설비 교체 및 보수공사",
+   "files": 4,
+   "links": 4
   }
  ]
 }
