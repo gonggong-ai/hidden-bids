@@ -7723,73 +7723,235 @@
     }
    ],
    "at": "2026-12-23"
+  },
+  {
+   "org": "원광대학교",
+   "id": "c34641f6aba440049b72b5476d39febc",
+   "title": "혼합기 1대 구입",
+   "date": "2026-12-23",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-혼합기.hwpx",
+     "path": "data/att/wku/c34641f6aba440049b72b5476d39febc/공고문-혼합기.hwpx",
+     "bytes": 76121
+    },
+    {
+     "name": "규격서-혼합기.pdf",
+     "path": "data/att/wku/c34641f6aba440049b72b5476d39febc/규격서-혼합기.pdf",
+     "bytes": 93744
+    }
+   ],
+   "at": "2026-12-24"
+  },
+  {
+   "org": "원광대학교",
+   "id": "6ce9a66ef84e4129a782e2ca8aed6502",
+   "title": "수직형 촉매반응장치 1SET 구입",
+   "date": "2026-12-23",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-수직형촉매반응장치.hwpx",
+     "path": "data/att/wku/6ce9a66ef84e4129a782e2ca8aed6502/공고문-수직형촉매반응장치.hwpx",
+     "bytes": 76388
+    },
+    {
+     "name": "규격서-수직형촉매반응장치.pdf",
+     "path": "data/att/wku/6ce9a66ef84e4129a782e2ca8aed6502/규격서-수직형촉매반응장치.pdf",
+     "bytes": 240592
+    }
+   ],
+   "at": "2026-12-24"
+  },
+  {
+   "org": "원광대학교",
+   "id": "360d4c77e7934951b96f29e19e8f72fd",
+   "title": "가스혼합기 1SET 외 1종 구입",
+   "date": "2026-12-23",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-가스혼합기외.hwpx",
+     "path": "data/att/wku/360d4c77e7934951b96f29e19e8f72fd/공고문-가스혼합기외.hwpx",
+     "bytes": 76345
+    },
+    {
+     "name": "규격서-가스혼합기외.pdf",
+     "path": "data/att/wku/360d4c77e7934951b96f29e19e8f72fd/규격서-가스혼합기외.pdf",
+     "bytes": 805543
+    }
+   ],
+   "at": "2026-12-24"
+  },
+  {
+   "org": "원광대학교",
+   "id": "cc6471e26c924e69814f240cb4833312",
+   "title": "가스 개질용 플라즈마토치 1SET 구입",
+   "date": "2026-12-23",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-플라즈마토치.hwpx",
+     "path": "data/att/wku/cc6471e26c924e69814f240cb4833312/공고문-플라즈마토치.hwpx",
+     "bytes": 76505
+    },
+    {
+     "name": "규격서-플라즈마토치.pdf",
+     "path": "data/att/wku/cc6471e26c924e69814f240cb4833312/규격서-플라즈마토치.pdf",
+     "bytes": 153535
+    }
+   ],
+   "at": "2026-12-24"
+  },
+  {
+   "org": "원광대학교",
+   "id": "0404bc6a7fea42bc8585a37e4d55c34e",
+   "title": "가스 개질용 수소화공정 시스템 1SET 구입",
+   "date": "2026-12-23",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-수소화공정.hwpx",
+     "path": "data/att/wku/0404bc6a7fea42bc8585a37e4d55c34e/공고문-수소화공정.hwpx",
+     "bytes": 76545
+    },
+    {
+     "name": "규격서-수소화공정.pdf",
+     "path": "data/att/wku/0404bc6a7fea42bc8585a37e4d55c34e/규격서-수소화공정.pdf",
+     "bytes": 199930
+    }
+   ],
+   "at": "2026-12-24"
+  },
+  {
+   "org": "원광대학교",
+   "id": "0e9ac9e94a2948bd8a1e8e48d4f88e5f",
+   "title": "산학협력단 동계단체복 구매",
+   "date": "2026-12-23",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "공고문-동계 단체복.hwpx",
+     "path": "data/att/wku/0e9ac9e94a2948bd8a1e8e48d4f88e5f/공고문-동계 단체복.hwpx",
+     "bytes": 74283
+    },
+    {
+     "name": "규격서_ 동계 단체복.pdf",
+     "path": "data/att/wku/0e9ac9e94a2948bd8a1e8e48d4f88e5f/규격서_ 동계 단체복.pdf",
+     "bytes": 119740
+    }
+   ],
+   "at": "2026-12-24"
+  },
+  {
+   "org": "원광대학교",
+   "id": "8638708ac1fd444f8803f67fd5a45c95",
+   "title": "(재공고) 모빌리티 재료비(반응조 하부 일반형, 콕크부 외 4종) 구매",
+   "date": "2026-12-23",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "재공고문-모빌리티 재료비.hwpx",
+     "path": "data/att/wku/8638708ac1fd444f8803f67fd5a45c95/재공고문-모빌리티 재료비.hwpx",
+     "bytes": 76967
+    },
+    {
+     "name": "규격서-모빌리티 재료비.pdf",
+     "path": "data/att/wku/8638708ac1fd444f8803f67fd5a45c95/규격서-모빌리티 재료비.pdf",
+     "bytes": 493337
+    }
+   ],
+   "at": "2026-12-24"
+  },
+  {
+   "org": "원광대학교",
+   "id": "4179221a520846afb1aa38f83b384ab1",
+   "title": "각관 소방 감지기(차동식, 광전식) 교체 공사",
+   "date": "2026-12-18",
+   "link": "https://intra.wku.ac.kr/services/contract/cntrc.jsp",
+   "files": [
+    {
+     "name": "1. 공개견적 공고문.pdf",
+     "path": "data/att/wku/4179221a520846afb1aa38f83b384ab1/1. 공개견적 공고문.pdf",
+     "bytes": 79660
+    },
+    {
+     "name": "2. 시방서.pdf",
+     "path": "data/att/wku/4179221a520846afb1aa38f83b384ab1/2. 시방서.pdf",
+     "bytes": 40206
+    },
+    {
+     "name": "3. 소방시설 작동점검 지적사항.pdf",
+     "path": "data/att/wku/4179221a520846afb1aa38f83b384ab1/3. 소방시설 작동점검 지적사항.pdf",
+     "bytes": 44979
+    },
+    {
+     "name": "4. 개인정보 이용동의서.hwp",
+     "path": "data/att/wku/4179221a520846afb1aa38f83b384ab1/4. 개인정보 이용동의서.hwp",
+     "bytes": 119296
+    }
+   ],
+   "at": "2026-12-24"
   }
  ],
- "generatedAt": "2026-12-23T03:10:17.666Z",
+ "generatedAt": "2026-12-24T03:02:35.075Z",
  "report": [
   {
-   "job": "wooricard",
-   "err": "목록 데이터를 세 번 다 못 읽음"
-  },
-  {
-   "job": "shinhanlife",
-   "err": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.shinhanlife.co.kr/hp/cdhi0510.do\", waiting until \"domcontentloaded\"\n"
-  },
-  {
    "org": "원광대학교",
-   "id": "d718d943c6bd42d39bdb886636a4a5a2",
-   "title": "스마트널스 ENR 및 임상실습지원시스템 구매",
+   "id": "c34641f6aba440049b72b5476d39febc",
+   "title": "혼합기 1대 구입",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "ed39f9be62aa4176a43ba8f33814b4f4",
-   "title": "SOFC버튼셀 시험장치 1SET 외 1종 구입",
+   "id": "6ce9a66ef84e4129a782e2ca8aed6502",
+   "title": "수직형 촉매반응장치 1SET 구입",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "49d61864d2134c03bffcdc3eab577643",
-   "title": "가스크로마토그래프(연료전지용) 1대 외 1종 구입",
+   "id": "360d4c77e7934951b96f29e19e8f72fd",
+   "title": "가스혼합기 1SET 외 1종 구입",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "c6025f219a3b4605ba0118d641c59cca",
-   "title": "전기화학분석기 2대 외 1종 구입",
+   "id": "cc6471e26c924e69814f240cb4833312",
+   "title": "가스 개질용 플라즈마토치 1SET 구입",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "84dfe7ac727e49fdb4a9f2779b7dfe5e",
-   "title": "전자교탁 27대 외 4종 구입",
+   "id": "0404bc6a7fea42bc8585a37e4d55c34e",
+   "title": "가스 개질용 수소화공정 시스템 1SET 구입",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "63b210d01fbd471f8c6a1ceb3efc9d9b",
-   "title": "컴퓨터 9대 외 3종 구입",
+   "id": "0e9ac9e94a2948bd8a1e8e48d4f88e5f",
+   "title": "산학협력단 동계단체복 구매",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "32997e1e1be947969924bcccd1c59e0d",
-   "title": "(재공고) 수강용 탁자 30대 외 1종 구매",
+   "id": "8638708ac1fd444f8803f67fd5a45c95",
+   "title": "(재공고) 모빌리티 재료비(반응조 하부 일반형, 콕크부 외 4종) 구매",
    "files": 2,
    "links": 2
   },
   {
    "org": "원광대학교",
-   "id": "71bfe34d397844a091409a96e192c361",
-   "title": "[재공고] 과학문화 성과확산을 위한 홍보용 다이어리 제작",
-   "files": 2,
-   "links": 2
+   "id": "4179221a520846afb1aa38f83b384ab1",
+   "title": "각관 소방 감지기(차동식, 광전식) 교체 공사",
+   "files": 4,
+   "links": 4
   }
  ]
 }

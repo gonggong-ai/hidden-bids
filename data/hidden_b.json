@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:03:42.610Z",
+ "generatedAt": "2026-12-24T02:59:51.855Z",
  "rows": [
   {
    "org": "기아대책",
@@ -80,6 +80,14 @@
    "date": "2026-08-26",
    "dates": "",
    "link": "https://www.kfhi.or.kr/about/news/notice/79377?page=1&rows=10&total=2100&lang=&keyword=&keywordType=&category=notice&type=&display=&from=&to=&sort=id,DESC"
+  },
+  {
+   "org": "사회복지공동모금회",
+   "site": "https://chest.or.kr/bbs/1000/initPostList.do",
+   "title": "2026년 직원 채용 2차 전형 합격자 발표 및 3차 전형 안내",
+   "date": "2026-12-23",
+   "dates": "",
+   "link": "https://chest.or.kr/bbs/1000/initPostList.do"
   },
   {
    "org": "사회복지공동모금회",
@@ -170,12 +178,12 @@
    "link": "https://chest.or.kr/bbs/1000/initPostList.do"
   },
   {
-   "org": "사회복지공동모금회",
-   "site": "https://chest.or.kr/bbs/1000/initPostList.do",
-   "title": "계약직 채용 서류전형 합격자 발표(임원수행 및 총무)",
-   "date": "2026-10-14",
+   "org": "한국여자농구연맹",
+   "site": "https://www.wkbl.or.kr/m/news/notice_list.asp",
+   "title": "2026~2027시즌 페이크파울 현황(3라운드)",
+   "date": "2026-12-24",
    "dates": "",
-   "link": "https://chest.or.kr/bbs/1000/initPostList.do"
+   "link": "https://www.wkbl.or.kr/m/news/notice_view.asp?num=56721&page=1"
   },
   {
    "org": "한국여자농구연맹",
@@ -248,14 +256,6 @@
    "date": "2026-11-23",
    "dates": "",
    "link": "https://www.wkbl.or.kr/m/news/notice_view.asp?num=55891&page=1"
-  },
-  {
-   "org": "한국여자농구연맹",
-   "site": "https://www.wkbl.or.kr/m/news/notice_list.asp",
-   "title": "2026년 11월 셋째주 중계일정",
-   "date": "2026-11-17",
-   "dates": "",
-   "link": "https://www.wkbl.or.kr/m/news/notice_view.asp?num=55727&page=1"
   },
   {
    "org": "하나금융그룹",
@@ -492,8 +492,80 @@
   {
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "가속기)[재공고][KLS](53751)KLS 선형가속기 및 빔전송라인 빔 형상 모니터 YAG 스크린",
+   "date": "2026-12-24",
+   "dates": "마감 2027-01-05",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "대학)[재공고][53859]CD-SEM 유지보수",
+   "date": "2026-12-24",
+   "dates": "마감 2026-12-30",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "가속기)(53800)Autodesk PDMC 상용 지정 사용자용 연간 구독 라이선스 갱신",
+   "date": "2026-12-24",
+   "dates": "마감 2026-12-31",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "가속기)[KLS](53460)KLS 저장링 진공챔버, RF bellows 제작 및 valve 구매",
+   "date": "2026-12-24",
+   "dates": "마감 2027-02-02",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "산학)[53932]개발 저탄소 강판 적용 코어의 전자기 특성 평가",
+   "date": "2026-12-24",
+   "dates": "마감 2026-12-31",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "산학)[재공고][53828]AI 슈퍼컴퓨터 구매",
+   "date": "2026-12-24",
+   "dates": "마감 2026-12-30",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "산학)[재공고][53855]제트폴리셔",
+   "date": "2026-12-24",
+   "dates": "마감 2026-12-29",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "가속기)[재공고](134884) 2027년 연구소 승강기 8대 유지보수 용역",
+   "date": "2026-12-24",
+   "dates": "마감 2026-12-30",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "대학)[재공고][53598]ASML PAS 200B stepper 수리",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "dates": "마감 2026-12-29",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "가속기)[재공고](53896)XFEL 빔물리 머신러닝 연구용 GPU 구매",
+   "date": "2026-12-24",
    "dates": "마감 2026-12-29",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
@@ -501,7 +573,7 @@
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "산학)[재공고][53820]X-ray Diffraction Optics System",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "dates": "마감 2026-12-29",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
@@ -509,7 +581,7 @@
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "산학)[재공고][53803]라만 분광기",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "dates": "마감 2026-12-29",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
@@ -517,15 +589,23 @@
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "산학)[13-4873](P0295-2)Microsoft 소프트웨어 라이선스 임차",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "dates": "마감 2026-12-30",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
   {
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
+   "title": "대학)[53857]실험동물센터 밀폐형 냉각탑 정비 작업",
+   "date": "2026-12-24",
+   "dates": "마감 2026-12-31",
+   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+  },
+  {
+   "org": "포항공과대학교",
+   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "가속기)(53937) PAL 화학폐기물 위탁 처리 구매",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "dates": "마감 2026-12-31",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
@@ -533,7 +613,7 @@
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "산학)[재공고][11-12163]액중 플라즈마 발생용 펄스 변조기",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "dates": "마감 2026-12-28",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
@@ -541,7 +621,7 @@
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "대학)[53874][53875]제2공학관 1.2.3층 화장실 공사 (건축.설비)",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "dates": "마감 2027-01-07",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
@@ -549,7 +629,7 @@
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "가속기)[재공고][KLS](53733)KLS RF Cavity 이온펌프 시스템",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "dates": "마감 2026-12-30",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
@@ -557,7 +637,7 @@
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "가속기)[재공고][KLS](53726)KLS RF Cavity 진공게이지 시스템",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "dates": "마감 2026-12-30",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
@@ -565,89 +645,33 @@
    "org": "포항공과대학교",
    "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
    "title": "가속기)(53965) 유해야생동물 차단용 안전휀스 설치",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "dates": "마감 2027-01-06",
    "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
   },
   {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "산학)[53955]위상 전용 공간광변조기 구매",
-   "date": "2026-12-23",
-   "dates": "마감 2026-12-29",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+   "org": "동아대학교",
+   "site": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170",
+   "title": "컬리너리&푸드비즈니스학과 주방설비 구매",
+   "date": "2026-12-24",
+   "dates": "공고번호 BD20261224-0003",
+   "link": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170"
   },
   {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "산학)[53881]Live cell imaging system",
+   "org": "동아대학교",
+   "site": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170",
+   "title": "건설과/승학캠퍼스 공과대학 4호관 옥상 고가수조 등 4개소 펌프 및 밸브류 등 교체 공사",
    "date": "2026-12-23",
-   "dates": "마감 2026-12-29",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+   "dates": "공고번호 BD20261223-0002",
+   "link": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170"
   },
   {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "대학)[53933]랙 장착형 가변 파장 레이저 광원, O-대역",
+   "org": "동아대학교",
+   "site": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170",
+   "title": "승학캠퍼스 공과대학4호관 바이오헬스 첨단신약 특성화 실습실(S12-0105) 환경개선공사(건축)",
    "date": "2026-12-23",
-   "dates": "마감 2026-12-29",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
-  },
-  {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "대학)[재공고][53699](글로컬)세척시스템",
-   "date": "2026-12-23",
-   "dates": "마감 2026-12-24",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
-  },
-  {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "대학)[53847][53848][53850]2026학년도 학과 시설 개선공사_제4공학관 화장실",
-   "date": "2026-12-23",
-   "dates": "마감 2026-12-30",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
-  },
-  {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "가속기)[재공고](53782) PAL-XFEL SBPM용 AFERTM V2 개발 및 제작",
-   "date": "2026-12-23",
-   "dates": "마감 2026-12-28",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
-  },
-  {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "산학)[취소공고][53881]Live cell imaging system",
-   "date": "2026-12-23",
-   "dates": "마감 2026-12-29",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
-  },
-  {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "산학)[53905]MEMS HF 증기 식각 장비 설치를 위한 장비 및 설비 공간 셋업",
-   "date": "2026-12-23",
-   "dates": "마감 2026-12-29",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
-  },
-  {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "가속기)(53858) PLS-Ⅱ SR수직형 Photon Absorber 교체및 초고진공 작업",
-   "date": "2026-12-23",
-   "dates": "마감 2026-12-24",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
-  },
-  {
-   "org": "포항공과대학교",
-   "site": "https://posbid.postech.ac.kr/web/comBidNoticeGuest",
-   "title": "산학)[53787][53789]AI 자율실험실 구축을 위한 연구시설 환경조성 공사(건축공사, 디자인공사)",
-   "date": "2026-12-23",
-   "dates": "마감 2027-01-05",
-   "link": "https://posbid.postech.ac.kr/web/comBidNoticeGuest"
+   "dates": "공고번호 BD20261223-0001",
+   "link": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170"
   },
   {
    "org": "동아대학교",
@@ -688,102 +712,6 @@
    "date": "2026-12-15",
    "dates": "공고번호 BD20261215-0002",
    "link": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170"
-  },
-  {
-   "org": "동아대학교",
-   "site": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170",
-   "title": "학생통학차량 운행용역 단가계약",
-   "date": "2026-12-15",
-   "dates": "공고번호 BD20261215-0001",
-   "link": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170"
-  },
-  {
-   "org": "동아대학교",
-   "site": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170",
-   "title": "승학캠퍼스 대학본부 및 인문과학대학 7층 노후 천장형 냉·난방기 교체 공사",
-   "date": "2026-12-11",
-   "dates": "공고번호 BD20261211-0002",
-   "link": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고]제2026-32호_동의대학교 외국어 및 한국어 비정규과정 위탁운영 사업자 선정 입찰 공고",
-   "date": "2026-12-21",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514663&article.offset=0&articleLimit=10"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고]제2026-31호_정보인프라팀 보안시스템 구입건",
-   "date": "2026-12-21",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514662&article.offset=0&articleLimit=10"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고]제2026-35호_[조기취업형계약학과] 디지털융합학과 PC외 7건 구입 입찰공고 입찰공고",
-   "date": "2026-12-21",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514661&article.offset=0&articleLimit=10"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고]제2026-34호_[대학혁신지원사업/국고] 응급구조학과 구급차모형 외 2건 구입 입찰공고",
-   "date": "2026-12-21",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514660&article.offset=0&articleLimit=10"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고]제2026-33호_BLIS(블렌디드 러닝 기반 임상 시뮬레이션 시스템)구입 입찰공고",
-   "date": "2026-12-18",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514652&article.offset=0&articleLimit=10"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고]제2026-22호_동의대학교 교내 환경미화 용역도급 입찰공고(재공고)",
-   "date": "2026-12-11",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514545&article.offset=0&articleLimit=10"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고] 산학협력단 제2026-47호_바이오헬스혁신융합대학사업단 BioHealth-X 교육과정 운영 지원용 실험·실습 기자재(노트북) 구입 건",
-   "date": "2026-12-03",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514228&article.offset=0&articleLimit=10"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고] 산학협력단 제2026-46호_D-COSS 바이오헬스 글로벌 커넥트(D-COSS Biohealth Global Connect) 프로그램 운영",
-   "date": "2026-12-03",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514227&article.offset=0&articleLimit=10"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고] 산학협력단 제2026-45호_2026학년도 동계 계절학기 AI 부트캠프 중급 특화 3개 교과목 위탁 운영",
-   "date": "2026-12-03",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514226&article.offset=0&articleLimit=10"
-  },
-  {
-   "org": "동의대학교",
-   "site": "https://www.deu.ac.kr/www/deu-bids.do",
-   "title": "[입찰공고] 산학협력단 제2026-44호_2026학년도 동계 계절수업 솔루션아키텍트 고급과정",
-   "date": "2026-12-03",
-   "dates": "",
-   "link": "https://www.deu.ac.kr/www/deu-bids.do?mode=view&articleNo=514225&article.offset=0&articleLimit=10"
   }
  ],
  "report": [
@@ -804,9 +732,9 @@
    "code": 200,
    "rows": 12,
    "sample": [
+    "2026-12-23 2026년 직원 채용 2차 전형 합격자 발표 및 3차 전형 안내",
     "2026-12-17 2026년 사랑의열매 고객만족도 및 인식조사 진행",
-    "2026-12-14 계약직 직원 채용(언론홍보)",
-    "2026-12-09 2026년 직원채용 서류전형 합격자 발표"
+    "2026-12-14 계약직 직원 채용(언론홍보)"
    ]
   },
   {
@@ -815,9 +743,9 @@
    "code": 200,
    "rows": 10,
    "sample": [
+    "2026-12-24 2026~2027시즌 페이크파울 현황(3라운드)",
     "2026-12-23 2026~2027 올스타 팬 투표 참여 이벤트 당첨자 발표",
-    "2026-12-23 우크블즈 인기투표 당첨자 발표",
-    "2026-12-21 2026년 12월 넷째주 중계일정"
+    "2026-12-23 우크블즈 인기투표 당첨자 발표"
    ]
   },
   {
@@ -859,32 +787,36 @@
    "code": 200,
    "rows": 20,
    "sample": [
-    "2026-12-23 대학)[재공고][53598]ASML PAS 200B stepper 수리",
-    "2026-12-23 산학)[재공고][53820]X-ray Diffraction Optics System",
-    "2026-12-23 산학)[재공고][53803]라만 분광기"
+    "2026-12-24 가속기)[재공고][KLS](53751)KLS 선형가속기 및 빔전송라인 빔 형상 모니터 YAG 스크린",
+    "2026-12-24 대학)[재공고][53859]CD-SEM 유지보수",
+    "2026-12-24 가속기)(53800)Autodesk PDMC 상용 지정 사용자용 연간 구독 라이선스 갱신"
    ]
   },
   {
    "org": "동아대학교",
    "url": "https://dx.donga.ac.kr/nxui/index.html?ui=simple#5170",
    "code": 200,
-   "rows": 7,
+   "rows": 8,
    "sample": [
-    "2026-12-22 한림생활관 부민관(국제관) 온수탱크 및 승학1관 오배수 횡주관 교체공사",
-    "2026-12-22 승학캠퍼스 예술체육대학1관 4, 6층 노후 샤워실 3개소 환경개선공사(전기)",
-    "2026-12-21 승학캠퍼스 예술체육대학 1관 4, 6층 노후 샤워실 환경개선공사(건축)"
+    "2026-12-24 컬리너리&푸드비즈니스학과 주방설비 구매",
+    "2026-12-23 건설과/승학캠퍼스 공과대학 4호관 옥상 고가수조 등 4개소 펌프 및 밸브류 등 교체 공사",
+    "2026-12-23 승학캠퍼스 공과대학4호관 바이오헬스 첨단신약 특성화 실습실(S12-0105) 환경개선공사(건축)"
    ]
   },
   {
    "org": "동의대학교",
    "url": "https://www.deu.ac.kr/www/deu-bids.do",
    "code": 200,
-   "rows": 10,
-   "sample": [
-    "2026-12-21 [입찰공고]제2026-32호_동의대학교 외국어 및 한국어 비정규과정 위탁운영 사업자 선정 입찰 공고",
-    "2026-12-21 [입찰공고]제2026-31호_정보인프라팀 보안시스템 구입건",
-    "2026-12-21 [입찰공고]제2026-35호_[조기취업형계약학과] 디지털융합학과 PC외 7건 구입 입찰공고 입찰공고"
-   ]
+   "rows": 0,
+   "sample": [],
+   "debug": {
+    "title": "",
+    "finalUrl": "https://www.deu.ac.kr/www/deu-bids.do",
+    "textLen": 215,
+    "dates": 1,
+    "head": " The request / response that are contrary to the Web firewall security policies have been blocked. Detect time 2026-12-24 12:00:10 Detect client IP 132.196.85.198 Detect URL https://www.deu.ac.kr/www/"
+   },
+   "xhr": []
   }
  ]
 }
