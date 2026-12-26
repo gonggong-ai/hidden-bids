@@ -7995,35 +7995,11 @@
    "at": "2026-12-25"
   }
  ],
- "generatedAt": "2026-12-25T02:55:33.897Z",
+ "generatedAt": "2026-12-26T02:46:02.193Z",
  "report": [
   {
-   "org": "우리카드",
-   "id": "20261224143404979",
-   "title": "[입찰공고]2026년 네트워크 노후장비 교체[대형스위치]",
-   "files": 3,
-   "links": 3
-  },
-  {
-   "org": "우리카드",
-   "id": "20261224143621722",
-   "title": "[입찰공고]2026년 네트워크 노후장비 교체[소형L4스위치]",
-   "files": 3,
-   "links": 3
-  },
-  {
-   "org": "우리카드",
-   "id": "20261224142804271",
-   "title": "[입찰공고]2026년 네트워크 노후장비 교체[소형VPN]",
-   "files": 3,
-   "links": 3
-  },
-  {
-   "org": "우리카드",
-   "id": "20261224142150225",
-   "title": "[입찰공고]2026년 네트워크 노후장비 교체[(소형)스위치,라우터]",
-   "files": 3,
-   "links": 3
+   "job": "shinhanlife",
+   "err": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.shinhanlife.co.kr/hp/cdhi0510.do\", waiting until \"domcontentloaded\"\n"
   }
  ]
 }
